@@ -22,3 +22,6 @@
 ```bash
 pip install playwright
 playwright install chromium
+
+### 2. วิธีรันการทดสอบ
+พิมพ์คำสั่งใน Terminal: python test_empeo.py
